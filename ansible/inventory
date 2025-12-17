@@ -1,0 +1,5 @@
+[bastion]
+51.20.126.234 ansible_user=ubuntu ansible_ssh_private_key_file=/home/rashmika/Desktop/assignmnentNew/RashAppKey.pem
+
+[private]
+10.0.2.243 ansible_user=ubuntu ansible_ssh_private_key_file=/home/rashmika/Desktop/assignmnentNew/RashAppKey.pem ansible_ssh_common_args='-o ProxyCommand="ssh -W %h:%p -i /home/rashmika/Desktop/assignmnentNew/RashAppKey.pem ubuntu@51.20.126.234"'
