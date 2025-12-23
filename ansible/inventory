@@ -1,5 +1,9 @@
 [bastion]
-51.20.126.234 ansible_user=ubuntu ansible_ssh_private_key_file=/home/rashmika/Desktop/assignmnentNew/RashAppKey.pem
+3.108.169.57 ansible_user=ubuntu ansible_ssh_private_key_file=/home/rashmika/Desktop/assignmnentNew-clean/RashTeraKey.pem
 
 [private]
-10.0.2.243 ansible_user=ubuntu ansible_ssh_private_key_file=/home/rashmika/Desktop/assignmnentNew/RashAppKey.pem ansible_ssh_common_args='-o ProxyCommand="ssh -W %h:%p -i /home/rashmika/Desktop/assignmnentNew/RashAppKey.pem ubuntu@51.20.126.234"'
+10.70.3.181 ansible_user=ubuntu ansible_ssh_private_key_file=~/Desktop/assignmnentNew-clean/RashTeraKey.pem
+
+[private:vars]
+ansible_ssh_common_args=-o ForwardAgent=yes -o ProxyJump=ubuntu@3.108.169.57
+

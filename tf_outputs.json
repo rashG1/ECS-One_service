@@ -1,0 +1,22 @@
+{
+  "alb_dns": {
+    "sensitive": false,
+    "type": "string",
+    "value": "app-alb-assignment-1778843465.ap-south-1.elb.amazonaws.com"
+  },
+  "bastion_ip": {
+    "sensitive": false,
+    "type": "string",
+    "value": "43.205.71.196"
+  },
+  "private_ec2_ip": {
+    "sensitive": false,
+    "type": "string",
+    "value": "10.70.3.223"
+  },
+  "vpc_id": {
+    "sensitive": false,
+    "type": "string",
+    "value": "vpc-0c133e63947932896"
+  }
+}

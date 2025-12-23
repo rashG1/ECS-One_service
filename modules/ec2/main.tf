@@ -1,5 +1,5 @@
 resource "aws_instance" "this" {
-  ami                         = "ami-0fa91bc90632c73c9"
+  ami                         = "ami-02b8269d5e85954ef"
   instance_type               = var.instance_type
   subnet_id                   = var.subnet_id
   key_name                    = var.key_name

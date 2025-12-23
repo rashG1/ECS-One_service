@@ -4,6 +4,8 @@ module "vpc" {
   public_subnets  = var.public_subnets
   private_subnets = var.private_subnets
   env             = var.env
+  availability_zones = var.availability_zones
+  private_subnet_az  = var.private_subnet_az
 }
 
 module "security_groups" {
