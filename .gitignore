@@ -1,0 +1,38 @@
+
+
+
+./terraform
+./.terraform.lock.hcl
+./*.tfstate             
+./*.tfstate.backup
+./crash.log
+./override.tf
+./override.tf.json
+./*_override.tf
+./*_override.tf.json
+./.terraformrc
+./terraform.rc
+# Local .terraform directories
+**/.terraform/*
+# .tfvars files, which are likely to contain sensitive data
+*.tfvars
+*.tfvars.json
+# Ignore override files as they are usually used to override resources locally
+# to modify resource attributes during development and testing
+# Crash log files
+crash.log
+# Exclude CLI configuration files
+.terraformrc
+
+terraform.rc    
+
+# Ignore generated files
+*.tfplan
+*.tfplan.json
+
+# Ignore any files related to Terraform Cloud or Enterprise
+.terraform.d/
+.terraform.d/*
+# Ignore any backup files
+*.backup
+
